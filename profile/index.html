@@ -371,9 +371,9 @@ fill="currentColor" viewBox="0 0 20 20">
                     <div id="avg-score-value" class="text-2xl sm:text-3xl font-bold tracking-tight">-- / 100</div>
                 </div>
                 <!-- Червоний банер: Академічні заборгованості -->
-                <div class="bg-[#e74c3c] text-white rounded-md py-6 px-4 text-center shadow-sm">
+                <div class="bg-[#1CD079] text-white rounded-md py-6 px-4 text-center shadow-sm">
                     <div class="text-xs sm:text-sm font-medium opacity-95 mb-1">Академічні заборгованості</div>
-                    <div id="debt-count-value" class="text-2xl sm:text-3xl font-bold tracking-tight">-- (менше 60 балів)</div>
+                    <div id="debt-count-value" class="text-2xl sm:text-3xl font-bold tracking-tight">-- (більше 60 балів)</div>
                 </div>
             </div>
 
@@ -658,7 +658,7 @@ fill="currentColor" viewBox="0 0 20 20">
                             { title: 'Технічні засоби передачі інформації (Екз)', credits: 6, hours: 180, score: 61 },
                             { title: 'Технології розподілених систем та паралельних обчислень (Залік)', credits: 1, hours: 30, score: 62 },
                             { title: 'Технології розподілених систем та паралельних обчислень (Екз)', credits: 4, hours: 120, score: 62 },
-                            { title: 'Управління ІТ-проектами (Екз)', credits: 5, hours: 150, score: null }
+                            { title: 'Управління ІТ-проектами (Екз)', credits: 5, hours: 150, score: 62 }
                         ]
                     }
                 ]
@@ -736,7 +736,7 @@ function renderGrades() {
     const debtEl = document.getElementById('debt-count-value');
 
     if (avgEl) avgEl.textContent = `${avgScore} / 100`;
-    if (debtEl) debtEl.textContent = `${debtCount} (менше 60 балів)`;
+    if (debtEl) debtEl.textContent = `${debtCount} (більше 60 балів)`;
 
     // Побудова SVG-графіка
     renderGradesChart(semesterStats);
